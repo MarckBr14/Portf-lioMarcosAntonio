@@ -48,7 +48,8 @@ button:hover {
 /* ESTILO DO CABEÇALHO*/
 
 header {
-    padding: 40PX 4%;
+    padding: 5px 4%;
+    
 }
 
 header > .interface {
@@ -327,7 +328,8 @@ section.portfolio .flex {
 }
 
 .overlay a{
-    color: #fff;
+    color: #5d5b5b;
+    text-decoration: none;
 }
 
 /* ESTILO DO RODAPÉ */
